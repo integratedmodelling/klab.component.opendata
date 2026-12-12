@@ -1,0 +1,35 @@
+# Maven build output and release files
+target/
+${project.build.directory}/
+*.class
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Local IDE configuration
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+
+# Developer configuration and k.LAB credentials
+/.m2/
+/im.cert
+.env
+.env.*
+!.env.example
+
+# OS and JVM output
+.DS_Store
+Thumbs.db
+*.log
+replay_pid*
